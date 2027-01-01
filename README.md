@@ -223,6 +223,8 @@ We welcome contributions from the community to help us expand and enrich this re
 
 * 📖 [2025] **"Cognitive Agents in Urban Mobility: Integrating LLM Reasoning into Multi-Agent Simulations"**, *C. Calderón et al.* [Paper](https://doi.org/10.3390/s25185688) - [Code](https://github.com/cvcalderon/simfleetdatabridge_config)
 
+* 📖 [2025] **"Implicit Behavioral Alignment of Language Agents in High-Stakes Crowd Simulations"**, *Y. Wang et al.* [Paper](https://aclanthology.org/2025.emnlp-main.1562/) - [Code](https://github.com/HATS-ICT/PersonaEvolve)
+
 * 🔥📖 [2025] **"Large-language-model-driven agents for fire evacuation simulation in a cellular automata environment"**, *P. Dang et al.* [Paper](https://doi.org/10.1016/j.ssci.2025.106935)
 
 * 📖 [2025] **"Socio-technical regional disaster recovery modeling using generative LLM-based agents"**, *N. Blagojevic et al.* [Paper](https://doi.org/10.1016/j.ijdrr.2026.106205) - [Code](https://doi.org/10.5281/zenodo.19375963)
